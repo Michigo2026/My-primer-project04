@@ -1,0 +1,194 @@
+/* ==========================================
+   ⚙️ CONFIGURACIÓN GENERAL Y FONDO
+   ========================================== */
+body {
+    background-color: #0b0b0e; /* Fondo aún más oscuro para resaltar el neón */
+    color: #e2e8f0;            
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 100px; /* Espacio para que el encabezado flotante no tape el contenido */
+    box-sizing: border-box;
+}
+
+/* Estructura interna de las etiquetas y campos */
+.contenedor-suma div {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* ==========================================
+   🌌 ENCABEZADO Y TÍTULO (NEÓN PÚRPURA)
+   ========================================== */
+.header-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(11, 11, 14, 0.9); /* Fondo semi-transparente */
+    backdrop-filter: blur(5px);
+    border-bottom: 2px solid #9061f9;
+    box-shadow: 0 2px 15px rgba(144, 97, 249, 0.3); /* Resplandor inferior */
+    z-index: 1000;
+}
+
+.titulo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #a78bfa; 
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 0;
+    padding: 15px 0;
+    text-align: center;
+    /* Efecto de texto neón */
+    text-shadow: 0 0 5px #9061f9, 0 0 15px #9061f9; 
+}
+
+/* ==========================================
+   🟢 CAJA CONTENEDORA DE LA SUMA (NEÓN VERDE)
+   ========================================== */
+.contenedor-suma {
+    background-color: #111813; /* Fondo oscuro con un ligero matiz verde */
+    border: 2px solid #10b981;  /* Borde Verde Esmeralda */
+    border-radius: 16px;
+    padding: 30px;
+    width: 340px;
+    box-sizing: border-box;
+    /* Resplandor neón verde exterior e interior */
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.2), 
+                inset 0 0 15px rgba(16, 185, 129, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ==========================================
+   🏷️ ETIQUETAS (LABELS)
+   ========================================== */
+.X1::before {
+    content: attr(valor);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    color: #34d399; /* Texto verde claro a juego con la caja */
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* ==========================================
+   📥 CAJAS DE ENTRADA Y PLACEHOLDERS
+   ========================================== */
+.c1 {
+    width: 100%;
+    padding: 12px;
+    background-color: #070a08; 
+    border: 1px solid #1f2937;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+/* Estilo para los mensajes internos cuando están vacíos */
+.c1::placeholder {
+    color: #4b5563; /* Gris apagado inicial */
+    font-size: 0.9rem;
+    font-style: italic;
+    transition: color 0.3s ease;
+}
+
+/* Enfoque de los inputs con brillo neón */
+.c1:focus {
+    outline: none;
+    border-color: #10b981;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.5);
+}
+
+.c1:focus::placeholder {
+    color: #059669; /* El placeholder brilla sutilmente si clickeas y sigue vacío */
+}
+
+/* Output de resultado destacado */
+#result {
+    background-color: #040705;
+    border: 1px dashed #10b981;
+    color: #34d399;
+    font-weight: bold;
+    text-shadow: 0 0 5px rgba(52, 211, 153, 0.5);
+}
+
+/* ==========================================
+   🔘 BOTONES
+   ========================================== */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: all 0.2s ease;
+}
+
+.Boton1 {
+    background: linear-gradient(135deg, #059669, #10b981);
+    color: #ffffff;
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+}
+
+.Boton1:hover {
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.7);
+    transform: scale(1.02);
+}
+
+.Boton2 {
+    background-color: #1f2937;
+    color: #9ca3af;
+    border: 1px solid #374151;
+}
+
+.Boton2:hover {
+    background-color: #ef4444;
+    color: #ffffff;
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.6);
+    border-color: transparent;
+    transform: scale(1.02);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* ==========================================
+   🔮 FOOTER MORADO NEÓN
+   ========================================== */
+.top-inferior {
+    width: 100%;
+    margin-top: 50px;
+    padding: 20px 0;
+    border-top: 1px solid #7c3aed; /* Línea divisoria morada */
+    box-shadow: inset 0 5px 10px rgba(124, 58, 237, 0.05);
+    text-align: center;
+}
+
+.copy {
+    font-size: 0.85rem;
+    color: #c084fc; /* Texto morado brillante */
+    letter-spacing: 0.5px;
+    margin: 0;
+    font-weight: 500;
+    text-shadow: 0 0 8px rgba(192, 132, 252, 0.3);
+}
